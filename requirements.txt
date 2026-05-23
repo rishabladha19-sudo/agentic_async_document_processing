@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+celery[redis]
+redis
+httpx
+certifi
+pydantic-settings
+prometheus-client
+python-json-logger
+google-generativeai
+pypdf
+pytest

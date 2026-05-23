@@ -1,0 +1,14 @@
+.venv/
+.pytest_cache/
+__pycache__/
+results/
+data/
+docs/
+run_*/
+latest.txt
+latest.json
+.env
+*.pyc
+*.pyo
+*.pyd
+*.log
